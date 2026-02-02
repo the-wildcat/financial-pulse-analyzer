@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  financial-analyzer:
+    build: .
+    volumes:
+      # This maps the container's output folder back to your laptop
+      # So when the container saves charts, they appear on your Windows desktop!
+      - ./data:/app/data
